@@ -1,0 +1,15 @@
+.logo{
+    height:200px;
+    width: 350px;
+   align-content: start;
+}
+.landing{
+    height: 400px;
+    width: 800px;
+}
+.navigation{
+        list-style-type: none;
+        text-align: right;
+        margin:px; ;
+        padding: 0;
+}
